@@ -1,0 +1,59 @@
+
+body {
+    margin: 0;
+    background: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+form {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.btn-cadastro {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.btn-cadastro:hover {
+    background: #e8f0ff;
+}
+
