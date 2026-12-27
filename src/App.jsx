@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import {Route,Routes} from 'react-router-dom'
-import {Home} from './pages/Home.jsx'
+import { LandingPage } from './pages/LandingPage.jsx'
 
 function App() {
   return(
     <Routes>
-       <Route path = '/' element = {<Home />} />
+       <Route path = '/' element = {<LandingPage />} />
     </Routes>
  )
 }

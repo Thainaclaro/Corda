@@ -1,0 +1,124 @@
+
+/* NAVBAR */
+.corda-navbar {
+  background: #ffffff;
+  padding: 14px 24px;
+  border-bottom: 1px solid #e8edf3;
+}
+
+/* MARCA */
+.corda-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #172b4d;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  font-size: 19px;
+}
+
+/* BOTÃO MENU */
+.menu-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #eff6ff;
+  color: #2563eb;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.menu-button:hover {
+  background: #dbeafe;
+}
+
+.menu-lines {
+  font-size: 17px;
+}
+
+/* DRAWER */
+.corda-drawer {
+  width: 280px !important;
+  border: none;
+}
+
+.corda-drawer .offcanvas-header {
+  padding: 25px 22px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.corda-drawer .offcanvas-title {
+  color: #172b4d;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* MENU */
+.menu-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 12px 0 15px;
+}
+
+.corda-drawer .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  color: #64748b;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.corda-drawer .nav-link span {
+  font-size: 19px;
+}
+
+.corda-drawer .nav-link:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.corda-drawer .nav-link.active {
+  background: #eff6ff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* RODAPÉ */
+.drawer-footer {
+  position: absolute;
+  bottom: 20px;
+  left: 22px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  margin-right: 7px;
+}
